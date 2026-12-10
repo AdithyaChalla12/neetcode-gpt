@@ -6,8 +6,6 @@ class Solution:
         # Round final answer to 5 decimal places
         x=init
         for _ in range(iterations):
-            gradient_descent=2*x
-            x=x-learning_rate*gradient_descent
+            gradient=2*x
+            x=x-learning_rate*gradient
         return round(x,5)
-        
-
