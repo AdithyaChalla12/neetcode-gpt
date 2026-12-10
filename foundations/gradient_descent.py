@@ -8,6 +8,6 @@ class Solution:
         for _ in range(iterations):
             gradient_descent=2*x
             x=x-learning_rate*gradient_descent
-        return(round(x,5))
+        return round(x,5)
         
 
