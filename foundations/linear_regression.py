@@ -14,5 +14,5 @@ class Solution:
         # Round to 5 decimal places
 
         mse=np.mean((model_prediction-ground_truth)**2)
-        return round(mse,5)
+        return np.round(mse,5)
         
