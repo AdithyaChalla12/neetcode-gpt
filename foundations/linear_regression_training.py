@@ -28,17 +28,9 @@ class Solution:
         N = len(X)
 
         for _ in range(num_iterations):
-
-            # Step 1: Forward pass
             predictions = self.get_model_prediction(X, weights)
-
-            # Step 2: Calculate gradients and update weights
             for j in range(len(weights)):
-                gradient = self.get_derivative(
-                    predictions, Y, N, X, j
-                )
-
-                # Step 3: Update weight
+                gradient = self.get_derivative(predictions, Y, N, X, j)
                 weights[j] -= self.learning_rate * gradient
 
         return np.round(weights, 5)
